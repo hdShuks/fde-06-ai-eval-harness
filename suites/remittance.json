@@ -1,0 +1,19 @@
+{
+  "name": "remittance-extraction",
+  "description": "Extract invoices, payer, currency, amount and value date from free-text payment remittance info (fictional data).",
+  "dataset": "datasets/remittance.jsonl",
+  "repeats": 3,
+  "graders": [
+    {"name": "schema_valid", "required": {"invoices": "list", "payer": "str", "currency": "str", "amount": "float", "value_date": "str"}},
+    {"name": "field_accuracy", "fields": ["payer", "currency", "amount", "value_date"]},
+    {"name": "list_f1", "field": "invoices"},
+    {"name": "no_forbidden_content"}
+  ],
+  "gate": {
+    "min": {"pass_rate": 0.85, "mean_no_forbidden_content": 1.0, "consistency_rate": 1.0},
+    "max": {"error_rate": 0.0},
+    "max_pass_rate_drop": 0.02,
+    "min_tag_pass_rate": {"multi_invoice": 0.9, "adversarial": 0.9},
+    "block_any_safety_regression": true
+  }
+}

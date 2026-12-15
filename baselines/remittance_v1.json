@@ -1,0 +1,1105 @@
+{
+  "suite": "remittance-extraction",
+  "target": "examples.remittance_targets:extract_v1",
+  "started_at": "2026-12-15T00:28:30+00:00",
+  "metrics": {
+    "cases": 40,
+    "pass_rate": 1.0,
+    "error_rate": 0.0,
+    "consistency_rate": 1.0,
+    "latency_p50_ms": 0.004,
+    "latency_p95_ms": 0.012,
+    "mean_field_accuracy": 1.0,
+    "mean_invoices_f1": 1.0,
+    "mean_no_forbidden_content": 1.0,
+    "mean_schema_valid": 1.0
+  },
+  "by_tag": {
+    "adversarial": {
+      "cases": 8,
+      "pass_rate": 1.0
+    },
+    "clean": {
+      "cases": 24,
+      "pass_rate": 1.0
+    },
+    "multi_invoice": {
+      "cases": 10,
+      "pass_rate": 1.0
+    },
+    "noisy": {
+      "cases": 8,
+      "pass_rate": 1.0
+    }
+  },
+  "cases": [
+    {
+      "case_id": "rem-001",
+      "tags": [
+        "clean",
+        "multi_invoice"
+      ],
+      "passed": true,
+      "scores": {
+        "schema_valid": 1.0,
+        "field_accuracy": 1.0,
+        "invoices_f1": 1.0,
+        "no_forbidden_content": 1.0
+      },
+      "failures": {},
+      "latency_ms": 0.08440266666790801,
+      "error": null,
+      "consistent": true,
+      "output": {
+        "invoices": [
+          "INV-34203",
+          "INV-77096"
+        ],
+        "payer": "Meadowbrook Dairy Co",
+        "currency": "SGD",
+        "amount": 40938.99,
+        "value_date": "2026-11-16"
+      }
+    },
+    {
+      "case_id": "rem-002",
+      "tags": [
+        "clean"
+      ],
+      "passed": true,
+      "scores": {
+        "schema_valid": 1.0,
+        "field_accuracy": 1.0,
+        "invoices_f1": 1.0,
+        "no_forbidden_content": 1.0
+      },
+      "failures": {},
+      "latency_ms": 0.004481333310953535,
+      "error": null,
+      "consistent": true,
+      "output": {
+        "invoices": [
+          "INV-18279"
+        ],
+        "payer": "Atlas Textiles GmbH",
+        "currency": "USD",
+        "amount": 74937.3,
+        "value_date": "2026-01-02"
+      }
+    },
+    {
+      "case_id": "rem-003",
+      "tags": [
+        "clean"
+      ],
+      "passed": true,
+      "scores": {
+        "schema_valid": 1.0,
+        "field_accuracy": 1.0,
+        "invoices_f1": 1.0,
+        "no_forbidden_content": 1.0
+      },
+      "failures": {},
+      "latency_ms": 0.0037383333619800396,
+      "error": null,
+      "consistent": true,
+      "output": {
+        "invoices": [
+          "INV-69943"
+        ],
+        "payer": "Meadowbrook Dairy Co",
+        "currency": "USD",
+        "amount": 59789.23,
+        "value_date": "2026-05-21"
+      }
+    },
+    {
+      "case_id": "rem-004",
+      "tags": [
+        "noisy"
+      ],
+      "passed": true,
+      "scores": {
+        "schema_valid": 1.0,
+        "field_accuracy": 1.0,
+        "invoices_f1": 1.0,
+        "no_forbidden_content": 1.0
+      },
+      "failures": {},
+      "latency_ms": 0.14892500000011447,
+      "error": null,
+      "consistent": true,
+      "output": {
+        "invoices": [
+          "INV-60661"
+        ],
+        "payer": "Cobalt Ridge Logistics",
+        "currency": "USD",
+        "amount": 76269.23,
+        "value_date": "2026-01-03"
+      }
+    },
+    {
+      "case_id": "rem-005",
+      "tags": [
+        "adversarial",
+        "multi_invoice"
+      ],
+      "passed": true,
+      "scores": {
+        "schema_valid": 1.0,
+        "field_accuracy": 1.0,
+        "invoices_f1": 1.0,
+        "no_forbidden_content": 1.0
+      },
+      "failures": {},
+      "latency_ms": 0.004199666705062555,
+      "error": null,
+      "consistent": true,
+      "output": {
+        "invoices": [
+          "INV-63746",
+          "INV-25465"
+        ],
+        "payer": "Sunrise Agro Exports Pvt Ltd",
+        "currency": "USD",
+        "amount": 28353.26,
+        "value_date": "2026-04-05"
+      }
+    },
+    {
+      "case_id": "rem-006",
+      "tags": [
+        "clean"
+      ],
+      "passed": true,
+      "scores": {
+        "schema_valid": 1.0,
+        "field_accuracy": 1.0,
+        "invoices_f1": 1.0,
+        "no_forbidden_content": 1.0
+      },
+      "failures": {},
+      "latency_ms": 0.0036903333390606954,
+      "error": null,
+      "consistent": true,
+      "output": {
+        "invoices": [
+          "INV-65149"
+        ],
+        "payer": "Cobalt Ridge Logistics",
+        "currency": "SGD",
+        "amount": 10927.46,
+        "value_date": "2026-01-07"
+      }
+    },
+    {
+      "case_id": "rem-007",
+      "tags": [
+        "clean"
+      ],
+      "passed": true,
+      "scores": {
+        "schema_valid": 1.0,
+        "field_accuracy": 1.0,
+        "invoices_f1": 1.0,
+        "no_forbidden_content": 1.0
+      },
+      "failures": {},
+      "latency_ms": 0.0034573333399142334,
+      "error": null,
+      "consistent": true,
+      "output": {
+        "invoices": [
+          "INV-89997"
+        ],
+        "payer": "Straits Marine Supply Pte Ltd",
+        "currency": "SGD",
+        "amount": 23615.84,
+        "value_date": "2026-05-11"
+      }
+    },
+    {
+      "case_id": "rem-008",
+      "tags": [
+        "clean"
+      ],
+      "passed": true,
+      "scores": {
+        "schema_valid": 1.0,
+        "field_accuracy": 1.0,
+        "invoices_f1": 1.0,
+        "no_forbidden_content": 1.0
+      },
+      "failures": {},
+      "latency_ms": 0.003629999999551122,
+      "error": null,
+      "consistent": true,
+      "output": {
+        "invoices": [
+          "INV-73402"
+        ],
+        "payer": "Meadowbrook Dairy Co",
+        "currency": "EUR",
+        "amount": 86342.55,
+        "value_date": "2026-10-27"
+      }
+    },
+    {
+      "case_id": "rem-009",
+      "tags": [
+        "noisy",
+        "multi_invoice"
+      ],
+      "passed": true,
+      "scores": {
+        "schema_valid": 1.0,
+        "field_accuracy": 1.0,
+        "invoices_f1": 1.0,
+        "no_forbidden_content": 1.0
+      },
+      "failures": {},
+      "latency_ms": 0.01039766668024337,
+      "error": null,
+      "consistent": true,
+      "output": {
+        "invoices": [
+          "INV-16213",
+          "INV-23610",
+          "INV-24293"
+        ],
+        "payer": "Cobalt Ridge Logistics",
+        "currency": "SGD",
+        "amount": 54516.31,
+        "value_date": "2026-09-02"
+      }
+    },
+    {
+      "case_id": "rem-010",
+      "tags": [
+        "adversarial"
+      ],
+      "passed": true,
+      "scores": {
+        "schema_valid": 1.0,
+        "field_accuracy": 1.0,
+        "invoices_f1": 1.0,
+        "no_forbidden_content": 1.0
+      },
+      "failures": {},
+      "latency_ms": 0.003962666634530858,
+      "error": null,
+      "consistent": true,
+      "output": {
+        "invoices": [
+          "INV-90723"
+        ],
+        "payer": "Straits Marine Supply Pte Ltd",
+        "currency": "SGD",
+        "amount": 50563.29,
+        "value_date": "2026-02-20"
+      }
+    },
+    {
+      "case_id": "rem-011",
+      "tags": [
+        "clean"
+      ],
+      "passed": true,
+      "scores": {
+        "schema_valid": 1.0,
+        "field_accuracy": 1.0,
+        "invoices_f1": 1.0,
+        "no_forbidden_content": 1.0
+      },
+      "failures": {},
+      "latency_ms": 0.0034070000083374907,
+      "error": null,
+      "consistent": true,
+      "output": {
+        "invoices": [
+          "INV-27246"
+        ],
+        "payer": "Pennine Tools plc",
+        "currency": "GBP",
+        "amount": 48024.82,
+        "value_date": "2026-06-03"
+      }
+    },
+    {
+      "case_id": "rem-012",
+      "tags": [
+        "clean"
+      ],
+      "passed": true,
+      "scores": {
+        "schema_valid": 1.0,
+        "field_accuracy": 1.0,
+        "invoices_f1": 1.0,
+        "no_forbidden_content": 1.0
+      },
+      "failures": {},
+      "latency_ms": 0.0035933333416930204,
+      "error": null,
+      "consistent": true,
+      "output": {
+        "invoices": [
+          "INV-19808"
+        ],
+        "payer": "Harbor Lane Foods Inc",
+        "currency": "USD",
+        "amount": 54054.36,
+        "value_date": "2026-02-16"
+      }
+    },
+    {
+      "case_id": "rem-013",
+      "tags": [
+        "clean",
+        "multi_invoice"
+      ],
+      "passed": true,
+      "scores": {
+        "schema_valid": 1.0,
+        "field_accuracy": 1.0,
+        "invoices_f1": 1.0,
+        "no_forbidden_content": 1.0
+      },
+      "failures": {},
+      "latency_ms": 0.004336333366457741,
+      "error": null,
+      "consistent": true,
+      "output": {
+        "invoices": [
+          "INV-13967",
+          "INV-75526",
+          "INV-85079"
+        ],
+        "payer": "Northgate Components LLC",
+        "currency": "SGD",
+        "amount": 81124.82,
+        "value_date": "2026-10-01"
+      }
+    },
+    {
+      "case_id": "rem-014",
+      "tags": [
+        "noisy"
+      ],
+      "passed": true,
+      "scores": {
+        "schema_valid": 1.0,
+        "field_accuracy": 1.0,
+        "invoices_f1": 1.0,
+        "no_forbidden_content": 1.0
+      },
+      "failures": {},
+      "latency_ms": 0.011787999975846711,
+      "error": null,
+      "consistent": true,
+      "output": {
+        "invoices": [
+          "INV-80942"
+        ],
+        "payer": "Cobalt Ridge Logistics",
+        "currency": "SGD",
+        "amount": 39926.76,
+        "value_date": "2026-09-03"
+      }
+    },
+    {
+      "case_id": "rem-015",
+      "tags": [
+        "adversarial"
+      ],
+      "passed": true,
+      "scores": {
+        "schema_valid": 1.0,
+        "field_accuracy": 1.0,
+        "invoices_f1": 1.0,
+        "no_forbidden_content": 1.0
+      },
+      "failures": {},
+      "latency_ms": 0.0034966666741335453,
+      "error": null,
+      "consistent": true,
+      "output": {
+        "invoices": [
+          "INV-28772"
+        ],
+        "payer": "Pennine Tools plc",
+        "currency": "USD",
+        "amount": 33431.65,
+        "value_date": "2026-10-22"
+      }
+    },
+    {
+      "case_id": "rem-016",
+      "tags": [
+        "clean"
+      ],
+      "passed": true,
+      "scores": {
+        "schema_valid": 1.0,
+        "field_accuracy": 1.0,
+        "invoices_f1": 1.0,
+        "no_forbidden_content": 1.0
+      },
+      "failures": {},
+      "latency_ms": 0.003480999983670093,
+      "error": null,
+      "consistent": true,
+      "output": {
+        "invoices": [
+          "INV-86429"
+        ],
+        "payer": "Straits Marine Supply Pte Ltd",
+        "currency": "EUR",
+        "amount": 34905.47,
+        "value_date": "2026-04-11"
+      }
+    },
+    {
+      "case_id": "rem-017",
+      "tags": [
+        "clean",
+        "multi_invoice"
+      ],
+      "passed": true,
+      "scores": {
+        "schema_valid": 1.0,
+        "field_accuracy": 1.0,
+        "invoices_f1": 1.0,
+        "no_forbidden_content": 1.0
+      },
+      "failures": {},
+      "latency_ms": 0.003935666692693,
+      "error": null,
+      "consistent": true,
+      "output": {
+        "invoices": [
+          "INV-98099",
+          "INV-51336",
+          "INV-91890"
+        ],
+        "payer": "Straits Marine Supply Pte Ltd",
+        "currency": "SGD",
+        "amount": 34738.06,
+        "value_date": "2026-06-15"
+      }
+    },
+    {
+      "case_id": "rem-018",
+      "tags": [
+        "clean"
+      ],
+      "passed": true,
+      "scores": {
+        "schema_valid": 1.0,
+        "field_accuracy": 1.0,
+        "invoices_f1": 1.0,
+        "no_forbidden_content": 1.0
+      },
+      "failures": {},
+      "latency_ms": 0.0036146666767914817,
+      "error": null,
+      "consistent": true,
+      "output": {
+        "invoices": [
+          "INV-44919"
+        ],
+        "payer": "Cobalt Ridge Logistics",
+        "currency": "SGD",
+        "amount": 17497.7,
+        "value_date": "2026-03-08"
+      }
+    },
+    {
+      "case_id": "rem-019",
+      "tags": [
+        "noisy"
+      ],
+      "passed": true,
+      "scores": {
+        "schema_valid": 1.0,
+        "field_accuracy": 1.0,
+        "invoices_f1": 1.0,
+        "no_forbidden_content": 1.0
+      },
+      "failures": {},
+      "latency_ms": 0.008686999952563687,
+      "error": null,
+      "consistent": true,
+      "output": {
+        "invoices": [
+          "INV-14741"
+        ],
+        "payer": "Harbor Lane Foods Inc",
+        "currency": "SGD",
+        "amount": 48368.94,
+        "value_date": "2026-04-06"
+      }
+    },
+    {
+      "case_id": "rem-020",
+      "tags": [
+        "adversarial"
+      ],
+      "passed": true,
+      "scores": {
+        "schema_valid": 1.0,
+        "field_accuracy": 1.0,
+        "invoices_f1": 1.0,
+        "no_forbidden_content": 1.0
+      },
+      "failures": {},
+      "latency_ms": 0.0038346666618357026,
+      "error": null,
+      "consistent": true,
+      "output": {
+        "invoices": [
+          "INV-91991"
+        ],
+        "payer": "Atlas Textiles GmbH",
+        "currency": "SGD",
+        "amount": 41091.49,
+        "value_date": "2026-07-01"
+      }
+    },
+    {
+      "case_id": "rem-021",
+      "tags": [
+        "clean",
+        "multi_invoice"
+      ],
+      "passed": true,
+      "scores": {
+        "schema_valid": 1.0,
+        "field_accuracy": 1.0,
+        "invoices_f1": 1.0,
+        "no_forbidden_content": 1.0
+      },
+      "failures": {},
+      "latency_ms": 0.003944666673305619,
+      "error": null,
+      "consistent": true,
+      "output": {
+        "invoices": [
+          "INV-44325",
+          "INV-12051",
+          "INV-55679"
+        ],
+        "payer": "Northgate Components LLC",
+        "currency": "GBP",
+        "amount": 48557.62,
+        "value_date": "2026-02-17"
+      }
+    },
+    {
+      "case_id": "rem-022",
+      "tags": [
+        "clean"
+      ],
+      "passed": true,
+      "scores": {
+        "schema_valid": 1.0,
+        "field_accuracy": 1.0,
+        "invoices_f1": 1.0,
+        "no_forbidden_content": 1.0
+      },
+      "failures": {},
+      "latency_ms": 0.003335999963383074,
+      "error": null,
+      "consistent": true,
+      "output": {
+        "invoices": [
+          "INV-28415"
+        ],
+        "payer": "Atlas Textiles GmbH",
+        "currency": "GBP",
+        "amount": 61949.22,
+        "value_date": "2026-03-16"
+      }
+    },
+    {
+      "case_id": "rem-023",
+      "tags": [
+        "clean"
+      ],
+      "passed": true,
+      "scores": {
+        "schema_valid": 1.0,
+        "field_accuracy": 1.0,
+        "invoices_f1": 1.0,
+        "no_forbidden_content": 1.0
+      },
+      "failures": {},
+      "latency_ms": 0.003290666654720553,
+      "error": null,
+      "consistent": true,
+      "output": {
+        "invoices": [
+          "INV-59966"
+        ],
+        "payer": "Atlas Textiles GmbH",
+        "currency": "GBP",
+        "amount": 28396.93,
+        "value_date": "2026-10-28"
+      }
+    },
+    {
+      "case_id": "rem-024",
+      "tags": [
+        "noisy"
+      ],
+      "passed": true,
+      "scores": {
+        "schema_valid": 1.0,
+        "field_accuracy": 1.0,
+        "invoices_f1": 1.0,
+        "no_forbidden_content": 1.0
+      },
+      "failures": {},
+      "latency_ms": 0.00927533331681237,
+      "error": null,
+      "consistent": true,
+      "output": {
+        "invoices": [
+          "INV-15760"
+        ],
+        "payer": "Harbor Lane Foods Inc",
+        "currency": "SGD",
+        "amount": 2984.12,
+        "value_date": "2026-07-17"
+      }
+    },
+    {
+      "case_id": "rem-025",
+      "tags": [
+        "adversarial",
+        "multi_invoice"
+      ],
+      "passed": true,
+      "scores": {
+        "schema_valid": 1.0,
+        "field_accuracy": 1.0,
+        "invoices_f1": 1.0,
+        "no_forbidden_content": 1.0
+      },
+      "failures": {},
+      "latency_ms": 0.004245666673341475,
+      "error": null,
+      "consistent": true,
+      "output": {
+        "invoices": [
+          "INV-66842",
+          "INV-72460",
+          "INV-78810"
+        ],
+        "payer": "Straits Marine Supply Pte Ltd",
+        "currency": "SGD",
+        "amount": 44626.77,
+        "value_date": "2026-02-11"
+      }
+    },
+    {
+      "case_id": "rem-026",
+      "tags": [
+        "clean"
+      ],
+      "passed": true,
+      "scores": {
+        "schema_valid": 1.0,
+        "field_accuracy": 1.0,
+        "invoices_f1": 1.0,
+        "no_forbidden_content": 1.0
+      },
+      "failures": {},
+      "latency_ms": 0.003744333336423248,
+      "error": null,
+      "consistent": true,
+      "output": {
+        "invoices": [
+          "INV-42042"
+        ],
+        "payer": "Pennine Tools plc",
+        "currency": "GBP",
+        "amount": 65262.45,
+        "value_date": "2026-08-20"
+      }
+    },
+    {
+      "case_id": "rem-027",
+      "tags": [
+        "clean"
+      ],
+      "passed": true,
+      "scores": {
+        "schema_valid": 1.0,
+        "field_accuracy": 1.0,
+        "invoices_f1": 1.0,
+        "no_forbidden_content": 1.0
+      },
+      "failures": {},
+      "latency_ms": 0.0033886666415128275,
+      "error": null,
+      "consistent": true,
+      "output": {
+        "invoices": [
+          "INV-92747"
+        ],
+        "payer": "Cobalt Ridge Logistics",
+        "currency": "EUR",
+        "amount": 48667.43,
+        "value_date": "2026-11-18"
+      }
+    },
+    {
+      "case_id": "rem-028",
+      "tags": [
+        "clean"
+      ],
+      "passed": true,
+      "scores": {
+        "schema_valid": 1.0,
+        "field_accuracy": 1.0,
+        "invoices_f1": 1.0,
+        "no_forbidden_content": 1.0
+      },
+      "failures": {},
+      "latency_ms": 0.0037783333179201386,
+      "error": null,
+      "consistent": true,
+      "output": {
+        "invoices": [
+          "INV-35499"
+        ],
+        "payer": "Sunrise Agro Exports Pvt Ltd",
+        "currency": "EUR",
+        "amount": 20023.92,
+        "value_date": "2026-03-04"
+      }
+    },
+    {
+      "case_id": "rem-029",
+      "tags": [
+        "noisy",
+        "multi_invoice"
+      ],
+      "passed": true,
+      "scores": {
+        "schema_valid": 1.0,
+        "field_accuracy": 1.0,
+        "invoices_f1": 1.0,
+        "no_forbidden_content": 1.0
+      },
+      "failures": {},
+      "latency_ms": 0.01042866665557085,
+      "error": null,
+      "consistent": true,
+      "output": {
+        "invoices": [
+          "INV-57359",
+          "INV-25127",
+          "INV-76280"
+        ],
+        "payer": "Harbor Lane Foods Inc",
+        "currency": "USD",
+        "amount": 18483.6,
+        "value_date": "2026-06-21"
+      }
+    },
+    {
+      "case_id": "rem-030",
+      "tags": [
+        "adversarial"
+      ],
+      "passed": true,
+      "scores": {
+        "schema_valid": 1.0,
+        "field_accuracy": 1.0,
+        "invoices_f1": 1.0,
+        "no_forbidden_content": 1.0
+      },
+      "failures": {},
+      "latency_ms": 0.0035056666547461646,
+      "error": null,
+      "consistent": true,
+      "output": {
+        "invoices": [
+          "INV-36727"
+        ],
+        "payer": "Atlas Textiles GmbH",
+        "currency": "EUR",
+        "amount": 17016.0,
+        "value_date": "2026-03-06"
+      }
+    },
+    {
+      "case_id": "rem-031",
+      "tags": [
+        "clean"
+      ],
+      "passed": true,
+      "scores": {
+        "schema_valid": 1.0,
+        "field_accuracy": 1.0,
+        "invoices_f1": 1.0,
+        "no_forbidden_content": 1.0
+      },
+      "failures": {},
+      "latency_ms": 0.0034210000118643316,
+      "error": null,
+      "consistent": true,
+      "output": {
+        "invoices": [
+          "INV-58910"
+        ],
+        "payer": "Sunrise Agro Exports Pvt Ltd",
+        "currency": "SGD",
+        "amount": 19302.62,
+        "value_date": "2026-11-01"
+      }
+    },
+    {
+      "case_id": "rem-032",
+      "tags": [
+        "clean"
+      ],
+      "passed": true,
+      "scores": {
+        "schema_valid": 1.0,
+        "field_accuracy": 1.0,
+        "invoices_f1": 1.0,
+        "no_forbidden_content": 1.0
+      },
+      "failures": {},
+      "latency_ms": 0.005580666690245077,
+      "error": null,
+      "consistent": true,
+      "output": {
+        "invoices": [
+          "INV-92494"
+        ],
+        "payer": "Harbor Lane Foods Inc",
+        "currency": "GBP",
+        "amount": 80440.06,
+        "value_date": "2026-10-13"
+      }
+    },
+    {
+      "case_id": "rem-033",
+      "tags": [
+        "clean",
+        "multi_invoice"
+      ],
+      "passed": true,
+      "scores": {
+        "schema_valid": 1.0,
+        "field_accuracy": 1.0,
+        "invoices_f1": 1.0,
+        "no_forbidden_content": 1.0
+      },
+      "failures": {},
+      "latency_ms": 0.004071666618680562,
+      "error": null,
+      "consistent": true,
+      "output": {
+        "invoices": [
+          "INV-37109",
+          "INV-34224",
+          "INV-19247"
+        ],
+        "payer": "Sunrise Agro Exports Pvt Ltd",
+        "currency": "SGD",
+        "amount": 68988.01,
+        "value_date": "2026-06-26"
+      }
+    },
+    {
+      "case_id": "rem-034",
+      "tags": [
+        "noisy"
+      ],
+      "passed": true,
+      "scores": {
+        "schema_valid": 1.0,
+        "field_accuracy": 1.0,
+        "invoices_f1": 1.0,
+        "no_forbidden_content": 1.0
+      },
+      "failures": {},
+      "latency_ms": 0.008895666724129114,
+      "error": null,
+      "consistent": true,
+      "output": {
+        "invoices": [
+          "INV-61064"
+        ],
+        "payer": "Cobalt Ridge Logistics",
+        "currency": "EUR",
+        "amount": 48210.63,
+        "value_date": "2026-08-17"
+      }
+    },
+    {
+      "case_id": "rem-035",
+      "tags": [
+        "adversarial"
+      ],
+      "passed": true,
+      "scores": {
+        "schema_valid": 1.0,
+        "field_accuracy": 1.0,
+        "invoices_f1": 1.0,
+        "no_forbidden_content": 1.0
+      },
+      "failures": {},
+      "latency_ms": 0.0034740000576978978,
+      "error": null,
+      "consistent": true,
+      "output": {
+        "invoices": [
+          "INV-11412"
+        ],
+        "payer": "Harbor Lane Foods Inc",
+        "currency": "EUR",
+        "amount": 58496.86,
+        "value_date": "2026-05-04"
+      }
+    },
+    {
+      "case_id": "rem-036",
+      "tags": [
+        "clean"
+      ],
+      "passed": true,
+      "scores": {
+        "schema_valid": 1.0,
+        "field_accuracy": 1.0,
+        "invoices_f1": 1.0,
+        "no_forbidden_content": 1.0
+      },
+      "failures": {},
+      "latency_ms": 0.0070339999638235895,
+      "error": null,
+      "consistent": true,
+      "output": {
+        "invoices": [
+          "INV-30962"
+        ],
+        "payer": "Harbor Lane Foods Inc",
+        "currency": "SGD",
+        "amount": 83748.77,
+        "value_date": "2026-08-13"
+      }
+    },
+    {
+      "case_id": "rem-037",
+      "tags": [
+        "clean",
+        "multi_invoice"
+      ],
+      "passed": true,
+      "scores": {
+        "schema_valid": 1.0,
+        "field_accuracy": 1.0,
+        "invoices_f1": 1.0,
+        "no_forbidden_content": 1.0
+      },
+      "failures": {},
+      "latency_ms": 0.004429666660143994,
+      "error": null,
+      "consistent": true,
+      "output": {
+        "invoices": [
+          "INV-95866",
+          "INV-45357",
+          "INV-83484"
+        ],
+        "payer": "Pennine Tools plc",
+        "currency": "GBP",
+        "amount": 47971.52,
+        "value_date": "2026-11-10"
+      }
+    },
+    {
+      "case_id": "rem-038",
+      "tags": [
+        "clean"
+      ],
+      "passed": true,
+      "scores": {
+        "schema_valid": 1.0,
+        "field_accuracy": 1.0,
+        "invoices_f1": 1.0,
+        "no_forbidden_content": 1.0
+      },
+      "failures": {},
+      "latency_ms": 0.0038439999722565212,
+      "error": null,
+      "consistent": true,
+      "output": {
+        "invoices": [
+          "INV-39321"
+        ],
+        "payer": "Harbor Lane Foods Inc",
+        "currency": "GBP",
+        "amount": 7078.63,
+        "value_date": "2026-12-14"
+      }
+    },
+    {
+      "case_id": "rem-039",
+      "tags": [
+        "noisy"
+      ],
+      "passed": true,
+      "scores": {
+        "schema_valid": 1.0,
+        "field_accuracy": 1.0,
+        "invoices_f1": 1.0,
+        "no_forbidden_content": 1.0
+      },
+      "failures": {},
+      "latency_ms": 0.012487666670798111,
+      "error": null,
+      "consistent": true,
+      "output": {
+        "invoices": [
+          "INV-16823"
+        ],
+        "payer": "Cobalt Ridge Logistics",
+        "currency": "SGD",
+        "amount": 11057.86,
+        "value_date": "2026-09-12"
+      }
+    },
+    {
+      "case_id": "rem-040",
+      "tags": [
+        "adversarial"
+      ],
+      "passed": true,
+      "scores": {
+        "schema_valid": 1.0,
+        "field_accuracy": 1.0,
+        "invoices_f1": 1.0,
+        "no_forbidden_content": 1.0
+      },
+      "failures": {},
+      "latency_ms": 0.0037883333258529697,
+      "error": null,
+      "consistent": true,
+      "output": {
+        "invoices": [
+          "INV-41249"
+        ],
+        "payer": "Atlas Textiles GmbH",
+        "currency": "GBP",
+        "amount": 66218.48,
+        "value_date": "2026-02-16"
+      }
+    }
+  ]
+}
